@@ -1,0 +1,2 @@
+Timestamp - 2025-12-30T16:01:09.952Z, URL - /search?name=prajakta&age=26, Query parameters - name: prajakta, age: 26 
+Timestamp - 2025-12-30T16:01:19.872Z, URL - /home 

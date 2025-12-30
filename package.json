@@ -1,0 +1,19 @@
+{
+  "name": "url-parameter-http-methods",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Prajakta-2411/url-parameter-http-methods.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Prajakta-2411/url-parameter-http-methods/issues"
+  },
+  "homepage": "https://github.com/Prajakta-2411/url-parameter-http-methods#readme"
+}
